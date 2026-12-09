@@ -12,9 +12,6 @@ sessions receive scarce QKD key, always serving sensitive sessions first.
 |---|---|
 | `X-QSO_Team_Guide.pdf` | **Start here.** The whole project explained: idea, architecture, algorithms, tech stack, how to run, results, viva questions |
 | `X-QSO_IEEE_Paper.pdf` | The IEEE conference paper (final design and evaluation) |
-| `X-QSO_Implementation.pptx` | Implementation slides |
-| `X-QSO_PRD_v3.3.pdf`, `X-QSO_Implementation_Roadmap_v2.1.pdf` | Original requirements and plan. They describe the earlier byte-split key blending, which the final design replaced |
-| `X-QSO_Difficulty_Rating.pdf` | Component difficulty assessment |
 
 The hub keeps user keys isolated: Alice's phone, Bob's phone and Bob's vault run as separate
 device-agent processes that generate and keep every user key. The hub holds public keys,
