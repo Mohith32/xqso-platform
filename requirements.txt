@@ -1,0 +1,13 @@
+qiskit==2.5.2
+qiskit-aer==0.17.2
+cryptography==50.0.1
+kyber-py==1.2.0
+dilithium-py==1.4.0
+xgboost==3.2.0
+scikit-learn==1.9.0
+numpy==2.4.6
+scipy==1.17.1
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+mcp==2.3.0
+httpx==0.29.0

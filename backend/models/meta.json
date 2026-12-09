@@ -1,0 +1,12 @@
+{
+  "version": "xaisa-xgb-7",
+  "holdout_accuracy": 0.94,
+  "n_train": 22848,
+  "n_adversarial": 2848,
+  "class_balance": [
+    3612,
+    6985,
+    6211,
+    3192
+  ]
+}

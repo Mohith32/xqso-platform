@@ -1,0 +1,10 @@
+data/
+.venv/
+venv/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/models.candidate/
+backend/models.previous/
